@@ -2,7 +2,7 @@
 
 A reusable, zero-dependency **Terraform Module** to print clean, professional terminal status banners post-apply directly in your Terraform execution workflow.
 
-[![Terraform Registry](https://img.shields.io/badge/Terraform-Registry-623CE4.svg)](https://registry.terraform.io)
+[![Terraform Registry](https://img.shields.io/badge/Terraform-Registry-623CE4.svg)](https://registry.terraform.io/modules/kishormore14/tfout/utility/latest)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 ---
@@ -13,7 +13,7 @@ A reusable, zero-dependency **Terraform Module** to print clean, professional te
 - ⚡ **Auto-Binary Downloader**: Automatically resolves host OS (Windows, Linux, macOS) and architecture (`amd64`/`arm64`), fetching pre-compiled `tfout` binaries directly from release artifacts.
 - 🎨 **Status Banners**: Formats titles, badges (`SUCCESS`, `WARNING`, `ERROR`, `INFO`), messages, key-value details, and bullet points.
 - 🔒 **Sensitive Data Safe**: Supports security redaction standards.
-- 🛠️ **Terraform Registry Ready**: Can be published to registry.terraform.io for organization-wide or community reuse.
+- 🛠️ **Terraform Registry Ready**: Published through the Terraform Registry for community reuse.
 
 ---
 
@@ -24,7 +24,7 @@ Add the module to any Terraform configuration:
 ```hcl
 module "dns_banner" {
   source  = "kishormore14/tfout/utility"
-  version = "0.1.7"
+  version = "1.0.0"
 
   title   = "ROUTE53 HOSTED ZONE CREATED"
   status  = "success"
