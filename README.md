@@ -1,8 +1,9 @@
-# `tfout` Terminal Banner Terraform Module
+# `tfout` Terminal Banner Terraform Module (`kishormore14/tfout/utility`)
 
-A reusable, zero-dependency **Terraform Module** to print clean, professional terminal status banners post-apply directly in your Terraform execution workflow.
+A reusable, zero-dependency **Terraform Module** (`terraform-utility-tfout`) to print clean, professional terminal status banners, deployment summaries, and infrastructure outputs post-apply directly in your `terraform apply` and CI/CD execution workflow.
 
 [![Terraform Registry](https://img.shields.io/badge/Terraform-Registry-623CE4.svg)](https://registry.terraform.io/modules/kishormore14/tfout/utility/latest)
+[![GitHub Release](https://img.shields.io/github/v/release/kishormore14/tfout?label=tfout%20CLI)](https://github.com/kishormore14/tfout/releases/latest)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 ---
@@ -87,7 +88,7 @@ module "dns_banner" {
 | `border` | Box border style: `single`, `double`, `none` | `string` | `"single"` | no |
 | `color` | Color mode: `auto`, `always`, `never` | `string` | `"auto"` | no |
 | `show_sensitive` | Reveal sensitive values in output | `bool` | `false` | no |
-| `tfout_version` | Version of pre-compiled release binary | `string` | `"v0.1.5"` | no |
+| `tfout_version` | Version of pre-compiled release binary | `string` | `"v1.0.0"` | no |
 
 ---
 
@@ -106,6 +107,14 @@ module "dns_banner" {
 2. If `tfout` is already installed on PATH, it uses the local binary.
 3. If not found, it downloads the pre-compiled standalone binary for the host system into `.tfout/bin/`.
 4. A `null_resource` provisioner executes `tfout banner` during `terraform apply`.
+
+---
+
+## Related Links
+
+- **Terraform Registry**: [kishormore14/tfout/utility](https://registry.terraform.io/modules/kishormore14/tfout/utility/latest)
+- **Terraform Module Source**: [github.com/kishormore14/terraform-utility-tfout](https://github.com/kishormore14/terraform-utility-tfout)
+- **tfout CLI Binary & Source**: [github.com/kishormore14/tfout](https://github.com/kishormore14/tfout)
 
 ---
 
