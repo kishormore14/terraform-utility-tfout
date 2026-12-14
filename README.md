@@ -25,7 +25,7 @@ Add the module to any Terraform configuration:
 ```hcl
 module "dns_banner" {
   source  = "kishormore14/tfout/utility"
-  version = "1.0.1"
+  version = "1.0.0"
 
   title   = "ROUTE53 HOSTED ZONE CREATED"
   status  = "success"
@@ -88,7 +88,7 @@ module "dns_banner" {
 | `border` | Box border style: `single`, `double`, `none` | `string` | `"single"` | no |
 | `color` | Color mode: `auto`, `always`, `never` | `string` | `"auto"` | no |
 | `show_sensitive` | Reveal sensitive values in output | `bool` | `false` | no |
-| `tfout_version` | Version of pre-compiled release binary | `string` | `"v1.0.1"` | no |
+| `tfout_version` | Version of pre-compiled release binary | `string` | `"v1.0.0"` | no |
 
 ---
 
