@@ -73,7 +73,7 @@ variable "show_sensitive" {
 
 variable "tfout_version" {
   type        = string
-  default     = "v1.0.0"
+  default     = "v1.0.1"
   description = "Version of pre-compiled tfout release binary to download automatically if not found."
 }
 
